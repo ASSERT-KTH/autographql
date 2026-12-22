@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite the paper below.
+type: software
+title: autographql
+repository-code: https://github.com/ASSERT-KTH/autographql
+authors:
+- family-names: Zetterlund
+  given-names: Louise
+- family-names: Tiwari
+  given-names: Deepika
+- family-names: Monperrus
+  given-names: Martin
+- family-names: Baudry
+  given-names: Benoit
+preferred-citation:
+  type: conference-paper
+  title: Harvesting Production GraphQL Queries to Detect Schema Faults
+  authors:
+  - family-names: Zetterlund
+    given-names: Louise
+  - family-names: Tiwari
+    given-names: Deepika
+  - family-names: Monperrus
+    given-names: Martin
+  - family-names: Baudry
+    given-names: Benoit
+  year: 2022
+  collection-title: 2022 IEEE Conference on Software Testing, Verification and Validation (ICST 2022)
+  doi: 10.1109/ICST53961.2022.00014
+  url: https://arxiv.org/abs/2112.08267
+  identifiers:
+  - type: other
+    value: arXiv:2112.08267
